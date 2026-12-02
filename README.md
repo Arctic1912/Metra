@@ -1,2 +1,2 @@
-A statistical software package written in the Julia programming language
+A statistical software package written in the Julia programming language.
 
